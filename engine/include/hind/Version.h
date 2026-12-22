@@ -1,0 +1,6 @@
+#pragma once
+// HIND ENGINE — HIND GAME STUDIO — Developer: Mohanad Al-Aidi
+#define HIND_ENGINE_NAME "HIND ENGINE"
+#define HIND_ENGINE_VERSION "0.15.0-phase15"
+#define HIND_PROJECT_FORMAT_VERSION 1
+#define HIND_SCENE_FORMAT_VERSION 1

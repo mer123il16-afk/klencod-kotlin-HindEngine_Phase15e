@@ -1,0 +1,6 @@
+build/
+build-asan/
+android/.gradle/
+android/app/build/
+android/local.properties
+*.tmp
